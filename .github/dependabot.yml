@@ -1,0 +1,53 @@
+# Dependabot version updates: PRs semanales agrupando minor/patch por ecosistema.
+# Las actualizaciones major llegan en PRs individuales para revisarlas aparte.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directories:
+      - "/aws/lambda/ingest_processor"
+      - "/k8s/apps/client-app-1.0.0"
+      - "/k8s/apps/server-app-1.0.0"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      pip-minor-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: docker
+    directories:
+      - "/k8s/apps/client-app-1.0.0"
+      - "/k8s/apps/server-app-1.0.0"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      docker-minor-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: docker-compose
+    directory: "/aws/floci"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      docker-compose-minor-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
+  - package-ecosystem: terraform
+    directory: "/aws/terraform"
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      terraform-minor-patch:
+        patterns: ["*"]
+        update-types: [minor, patch]
+
