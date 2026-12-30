@@ -1,5 +1,5 @@
 # 1. Imagen base mínima y versionada explícitamente
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 # 2. Variables de entorno estándar
 ENV PYTHONUNBUFFERED=1 \
