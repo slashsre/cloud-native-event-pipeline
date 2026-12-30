@@ -1,6 +1,6 @@
 services:
   floci:
-    image: floci/floci:2.0.1
+    image: floci/floci:2.7.0
     ports:
       - "4566:4566"
     volumes:
@@ -13,7 +13,7 @@ services:
   # https://localhost/events con un cert de confianza (sin -k); nginx reenvía a
   # la API Gateway de Floci por la red interna (floci:4566).
   nginx:
-    image: nginx:1.27-alpine
+    image: nginx:1.31-alpine
     depends_on:
       - floci
     ports:
