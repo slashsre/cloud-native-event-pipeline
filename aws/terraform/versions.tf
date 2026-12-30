@@ -8,7 +8,7 @@ terraform {
       # (the API key is managed out-of-band via null_resource, see the
       # ingestion_api module), so we can run a modern provider. This also unlocks
       # newer Lambda runtimes (3.76.1's runtime validation caps python at 3.9).
-      version = "~> 5.0"
+      version = "~> 6.75"
     }
     random = {
       source  = "hashicorp/random"
